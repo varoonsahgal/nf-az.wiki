@@ -77,11 +77,18 @@ now, let's create our RG:
 * **Resource Group**: Select the one you created (e.g., `StudentLabRG-John`)
 * **Virtual Machine Name**: Use something unique like `WebVM-<YourName>` (Example: `WebVM-Sarah`)
 * **Region**: Same as the resource group (e.g., `West US 3`)
-* **Image**: **Ubuntu Server 22.04 LTS**
-* **Size**: **Standard\_B1s**
+* **Availability options**: No infra redundancy required
+* **Security Type**: Standard
+* **Image**: **Ubuntu Server 24.04 LTS**
+* **VM Architecture**: **x64**
+
+* **Size**: **Standard D2s V3**
 * **Authentication Type**: Choose **Password**
 * **Username**: e.g., `azureuser`
 * **Password**: Choose a strong password
+
+<img width="1185" height="650" alt="Screenshot 2026-03-24 at 5 05 01 PM" src="https://github.com/user-attachments/assets/de8b53e5-aa51-4157-ba6c-e6db9ce271c4" />
+
 
 ### Inbound Ports:
 
