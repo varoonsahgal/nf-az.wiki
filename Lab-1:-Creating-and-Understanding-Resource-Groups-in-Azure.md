@@ -104,10 +104,10 @@ Select your active subscription.
 
 Resource Group Name
 Use the naming convention:
-rg-azure-labs-{your-initials}
 
-Example:
-rg-azure-labs-vs
+Resource group name: StudentLabRG-<YourName>
+
+Example: StudentLabRG-Maya
 
 Region
 Choose:
