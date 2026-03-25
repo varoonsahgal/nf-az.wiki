@@ -231,7 +231,7 @@ See where full-power storage credentials live.
 
 ## Steps
 
-1. In your storage account, find **Access keys**.
+1. In your storage account, find **Access keys** by going to Security and Networking.
 2. Open that page.
 3. Notice that Azure provides account keys and connection strings.
 
