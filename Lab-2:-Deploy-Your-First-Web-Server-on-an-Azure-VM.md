@@ -1,4 +1,4 @@
-# Lab 2: Deploy Your First Web Server on an Azure VM and Explore Networking
+# Lab 2: Deploy Your First Web Server on an Azure VM
 
 ## Objective
 
