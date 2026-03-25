@@ -112,7 +112,7 @@ rg-azure-labs-vs
 Region
 Choose:
 
-* East US (recommended), or
+* West US (recommended), or
 * The region closest to you
 
 How to think about region selection:
@@ -121,7 +121,7 @@ How to think about region selection:
 * Compliance: some data must stay in specific regions
 * Cost: some regions are cheaper than others
 
-For this lab, use East US for consistency.
+For this lab, use West US for consistency.
 
 ---
 
