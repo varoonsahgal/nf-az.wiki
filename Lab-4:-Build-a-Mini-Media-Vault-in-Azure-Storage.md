@@ -7,6 +7,7 @@ In this lab, you will set up a simple Azure Storage solution for a fictional com
 
 <img width="537" height="357" alt="Screenshot 2026-03-25 at 10 01 46 AM" src="https://github.com/user-attachments/assets/17d457dd-2d9a-48ae-9acd-0ee3aba20b3b" />
 
+NOTE: Azure storage is not a database service unlike Azure SQL DB, Azure Cosmos DB, etc...
 
 ## Scenario
 
