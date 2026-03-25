@@ -319,7 +319,7 @@ It will be accessible from inside Azure networking, but not directly from your l
 ## Steps
 
 1. Search for **Virtual machines**.
-2. Click **+ Create > Azure virtual machine**.
+2. Click **+ Create > virtual machine**.
 
 ## Basics tab
 
@@ -329,42 +329,45 @@ Enter:
 * **Resource group**: use the same Resource Group from Lab 2
 * **Virtual machine name**: `private-vm-<YourName>`
 * **Region**: same region as your existing VM
-* **Availability options**: leave default
+* **Availability options**: No infra redundancy required
 * **Security type**: `Standard`
 * **Image**: `Ubuntu Server 24.04 LTS`
 * **VM architecture**: `x64`
 * **Size**: use the same small size as before if available
-* **Authentication type**: use the same style as Lab 2
-
-  * either `Password`
-  * or `SSH public key`
+* **Authentication type**: use `Password`
 * **Username**: `azureuser`
-
-If using password auth:
 
 * enter a strong password
 
-If using SSH public key:
-
-* use an existing key or generate one as instructed
 
 ## Inbound port rules
 
 Do **not** intentionally expose extra public ports.
 
-If the portal asks about inbound ports, keep it minimal.
+Set public inbound ports to `None`
+
+Do NOT hit review and create yet.
+
 
 ---
 
 ## Networking tab
+
+Do not hit review and create yet.  Scroll up a bit and got to the NEtworking tab
 
 This is the most important section.
 
 Set:
 
 * **Virtual network**: select the same VNet from Lab 2
-* **Subnet**: select `private-subnet`
+NOTE: the Virtual machine MUST have the same REGION as the VNET from earlier or you will not see the VNET as an option in the NEtworking section
+
+Azure requires the VNet to be in the same subscription and same Azure region. If you pick a different region on the VM create screen, that VNet won’t appear in the dropdown.
+
+* **Subnet**: select `private-subnet`. VERY IMPORTANT to get this right
 * **Public IP**: **None**
+
+Leave all other defaults alone.
 
 Double-check this:
 **Public IP must be set to None.**
