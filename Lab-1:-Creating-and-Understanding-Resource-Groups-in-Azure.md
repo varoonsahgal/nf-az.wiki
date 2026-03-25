@@ -112,8 +112,7 @@ rg-azure-labs-vs
 Region
 Choose:
 
-* West US (recommended), or
-* The region closest to you
+* West US
 
 How to think about region selection:
 
