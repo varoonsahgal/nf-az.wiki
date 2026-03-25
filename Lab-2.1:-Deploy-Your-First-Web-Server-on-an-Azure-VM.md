@@ -155,6 +155,9 @@ Example:
 
 An NSG acts like a firewall for Azure networking.
 
+Note that if you create a VM in the Azure portal, Azure automatically creates an NSG and associates it to the NIC that the portal creates. 
+Microsoft’s networking overview says the portal-created NSG is typically named after the VM with -nsg appended
+
 It controls which traffic is allowed in or out.
 
 For this lab, your VM needs:
@@ -164,8 +167,13 @@ For this lab, your VM needs:
 
 ## Steps
 
-1. In your VM page, click `Networking`.
-2. Review the inbound rules.
+1. In your VM page, click `Networking` -> `Network Settings`
+2. Review the inbound rules:
+
+
+<img width="1478" height="723" alt="Screenshot 2026-03-24 at 9 00 27 PM" src="https://github.com/user-attachments/assets/6dc8531d-93da-4570-9cc6-414ab0a3f556" />
+
+
 3. Confirm that:
 
    * SSH on port 22 is allowed
@@ -195,7 +203,7 @@ SSH is the standard secure way to remotely log in to a Linux server.
 
 ## SSH command
 
-Open your terminal and run:
+Open your terminal in your datacouch virtual machine and run:
 
 ```bash
 ssh azureuser@<your-public-ip>
