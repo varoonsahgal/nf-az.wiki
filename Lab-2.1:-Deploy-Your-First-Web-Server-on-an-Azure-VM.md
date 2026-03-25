@@ -122,6 +122,10 @@ If Azure only gives you a quick way to select SSH during creation, that is fine.
 
 Wait for deployment to finish.
 
+<img width="936" height="644" alt="Screenshot 2026-03-24 at 8 49 11 PM" src="https://github.com/user-attachments/assets/19d3d33a-4a6c-4372-9024-96e5ae0cf586" />
+
+
+
 ---
 
 # Part 3: Confirm Public IP Address
