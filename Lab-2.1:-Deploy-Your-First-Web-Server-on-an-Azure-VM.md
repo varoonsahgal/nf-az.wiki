@@ -49,6 +49,8 @@ By the end of this lab, you should understand:
 
 ## Why this matters
 
+Technically you have already done this in the last lab - no need to do it again!
+
 A Resource Group is a logical container for related Azure resources.
 
 For example, your VM, disk, public IP, and networking components can all live inside the same Resource Group.
@@ -60,20 +62,30 @@ One of the biggest advantages is lifecycle management:
 
 This makes cleanup much easier.
 
-## Steps
+Every Azure Virtual Machine (VM) must belong to a Resource Group.
 
-1. Sign in to the Azure Portal.
-2. In the search bar, type `Resource Groups`.
-3. Click `+ Create`.
-4. Enter the following:
+Without a resource group, Azure has no way to organize or control the VM and its associated resources (disks, NICs, public IP, NSG, etc.).
 
-   * Subscription: your active subscription
-   * Resource group name: `StudentLabRG-<YourName>`
+WIth resource groups, we get automatic lifecycle grouping
 
-     * Example: `StudentLabRG-Maya`
-   * Region: choose a region close to you, such as `East US` or `West US 3`
-5. Click `Review + Create`.
-6. Click `Create`.
+This is the biggest difference with AWS (in case you were wondering).
+
+Azure:
+
+Delete resource group → everything gone
+
+AWS:
+
+There is no single delete-all button
+
+You must:
+
+terminate EC2 (AWS equivalent of an Azure VM) delete EBS volumes delete Elastic IPs delete security groups delete load balancers
+
+👉 This is why beginners often leave resources running in AWS
+
+In AWS, the closest thing to resource groups is tags, which are a much weaker "boundary".
+
 
 ---
 
