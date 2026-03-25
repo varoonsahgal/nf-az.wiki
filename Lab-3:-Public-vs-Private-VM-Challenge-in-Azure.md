@@ -258,8 +258,15 @@ to:
 
 Enter the following:
 
+Subnet Purpose -> DefaUlt
 * **Name**: `private-subnet`
 * **Subnet address range**: choose a non-overlapping range
+
+
+You can copy these settings, check the box that says enable private subnet as well - all of the other settings below you can leave as default:
+
+<img width="827" height="714" alt="Screenshot 2026-03-24 at 10 08 10 PM" src="https://github.com/user-attachments/assets/3129764f-7b72-4916-91cf-72ebaecc624d" />
+
 
 ### Example
 
