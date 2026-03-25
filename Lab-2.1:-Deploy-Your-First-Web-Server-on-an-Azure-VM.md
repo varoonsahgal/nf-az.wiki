@@ -469,6 +469,130 @@ Expected result:
 
 ---
 
+## 10.1 Restrict Website Access to Your Own IP Address
+
+### Goal
+
+In this exercise, you will prove that your website is publicly reachable, then tighten the rule so only your own public IP address can access it.
+
+This shows how an NSG can be used to control who can reach a web server.
+
+---
+
+### Why this matters
+
+Right now, your HTTP rule likely allows traffic from `Any`, which means anyone on the internet can try to load your website.
+
+A more restrictive rule allows only requests coming from your own public IP address.
+
+---
+
+### Step 1: Prove the Website Is Public
+
+1. Copy your VM’s public IP address.
+2. Share it with another person.
+3. Have them open this in their browser:
+
+```text
+http://<your-vm-public-ip>
+```
+
+Expected result:
+
+* They should be able to load your website
+
+This proves the site is publicly reachable.
+
+---
+
+### Step 2: Find Your Public IP Address
+
+On your own computer, open a browser and search:
+
+```text
+what is my ip
+```
+
+Copy the public IP address shown.
+
+Example:
+
+```text
+73.201.44.18
+```
+
+---
+
+### Step 3: Restrict the HTTP Rule in the NSG
+
+1. In the Azure Portal, open your VM
+2. Click **Networking**
+3. Find the inbound rule for **HTTP (port 80)**
+4. Edit the rule
+5. Change:
+
+   * **Source**: `IP Addresses`
+   * **Source IP addresses/CIDR ranges**: `<your-public-ip>`
+
+If Azure expects CIDR notation, use:
+
+```text
+<your-public-ip>/32
+```
+
+Example:
+
+```text
+73.201.44.18/32
+```
+
+6. Save the rule
+
+---
+
+### Step 4: Test Access Again from Your Own Computer
+
+Open your browser and go to:
+
+```text
+http://<your-vm-public-ip>
+```
+
+Expected result:
+
+* The website should still load for you
+
+---
+
+### Step 5: Have Another Person Test Again
+
+Ask the same person to refresh the page or try again:
+
+```text
+http://<your-vm-public-ip>
+```
+
+Expected result:
+
+* The website should no longer load for them
+
+This proves the HTTP rule is now restricted to your IP only.
+
+---
+
+### Reflection
+
+1. What did the first test prove when another person could load your site?
+2. Why is allowing HTTP from only your IP more restrictive than allowing it from anywhere?
+3. What changed: the VM, the web server, or the network rule?
+
+---
+
+### Key takeaway
+
+When the HTTP rule allows `Any`, the site is public. When you limit the source to your own IP, the website becomes reachable only from your machine.
+---
+
 # Part 11: Optional Challenge — Break SSH, Then Fix It
 
 ## Important
