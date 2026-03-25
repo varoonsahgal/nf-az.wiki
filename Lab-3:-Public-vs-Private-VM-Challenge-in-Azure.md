@@ -397,11 +397,6 @@ Find the internal IP address of the private VM.
 
 Private VM private IP: `________________________`
 
-## Reflection
-
-Notice that there is **no public IP** shown.
-
-That means your laptop cannot reach this VM directly from the internet.
 
 ---
 
