@@ -76,8 +76,9 @@ Create the cloud storage “home” for your files.
    * **Resource group**: use your existing lab resource group, or create a new one if needed
    * **Storage account name**: choose a globally unique name, such as `mediavault<yourinitials><randomdigits>`
    * **Region**: choose a region close to you
-   * **Primary service**: Blob storage or the default storage account flow, depending on what the portal shows
-   * **Performance**: leave the default unless instructed otherwise
+   * **Preferred Storage Type**: Azure Blob Storage
+   * **Primary workload**: Other
+   * **Performance**: Standard
    * **Redundancy**: choose **LRS** for this lab
 
 For this lab, choose **LRS** because it is the simplest and lowest-cost redundancy option. Azure documents LRS as the lowest-cost redundancy option and notes that it stores multiple copies within a single datacenter. ([[Microsoft Learn](https://learn.microsoft.com/en-us/azure/storage/common/storage-disaster-recovery-guidance?utm_source=chatgpt.com)][7])
@@ -102,7 +103,7 @@ Create a simple place inside the storage account to hold uploaded files.
 1. Open your new storage account.
 2. In the left menu, find **Data storage**.
 3. Click **Containers**.
-4. Click **+ Container**.
+4. Click **+ Add Container**.
 5. Enter:
 
    * **Name**: `media`
@@ -113,7 +114,7 @@ Azure’s portal flow for containers is Storage account → Containers → + Con
 
 ## Reflection
 
-You can explain this simply as:
+You can understand this simply as:
 
 * storage account = cloud storage home
 * container = cloud folder
@@ -140,6 +141,8 @@ Upload:
 2. Click **Upload**.
 3. Select your files.
 4. Complete the upload.
+
+note that “containers” in Azure Storage means Blob Storage containers specifically, not all storage types. A storage account can hold blobs, files, queues, and tables, but the “container” term is the Blob Storage object that holds blobs.
 
 Azure’s portal quickstart for blobs includes creating a container and uploading block blobs through the portal. ([[Microsoft Learn](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-quickstart-blobs-portal?utm_source=chatgpt.com)][8])
 
@@ -173,6 +176,9 @@ Azure describes Hot as optimized for data accessed or modified frequently, Cool 
 4. Repeat for the other uploaded files.
 
 Azure allows tiers to be set on upload or changed after upload. Storage account default tier can be Hot or Cool, while Archive is set per blob rather than as the account default. ([[Microsoft Learn](https://learn.microsoft.com/en-us/azure/storage/blobs/access-tiers-online-manage?utm_source=chatgpt.com)][9])
+
+Look for the change tier option after you select an item:
+<img width="1433" height="738" alt="Screenshot 2026-03-25 at 10 32 11 AM" src="https://github.com/user-attachments/assets/1f1eab5c-8a35-43c3-ba48-c17593dfc5bd" />
 
 ## Reflection Questions
 
